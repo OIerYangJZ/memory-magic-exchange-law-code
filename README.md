@@ -173,6 +173,15 @@ tie-breaking.
 
 `data/enum_res2.pkl.bak-t19` is the `t <= 19` enumeration, kept for comparison.
 
+## Lean formalization
+
+[`lean/`](lean/) is a Lean 4 + Mathlib project, added on 2026-12-03, that formalizes the exponent bookkeeping
+and the elementary lemmas behind the rate 106/41. This rate is stated in the IEEE TIT version of the paper and rests
+on Part II of a companion manuscript in preparation. The project also formalizes the information-theoretic reduction
+(`lem:gibbs`, Fano). It has 124 theorems and builds with no `sorry`. The deep inputs (Klein's theorem, Lang–Weil, the
+determinant counts over Q(sqrt 2)) are hypotheses. See [`lean/README.md`](lean/README.md) for what is proved and how
+to build it.
+
 ## License
 
 - Code (the files in `scripts/` and the scripts and programs in `research/`: `*.py`, `*.cpp`, `*.sh`):

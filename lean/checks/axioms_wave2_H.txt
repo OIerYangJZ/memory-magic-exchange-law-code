@@ -1,0 +1,6 @@
+'MmxLean.H.H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MmxLean.H.H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MmxLean.H.H3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MmxLean.H.H4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MmxLean.H.H5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MmxLean.H.H6' depends on axioms: [propext, Classical.choice, Quot.sound]

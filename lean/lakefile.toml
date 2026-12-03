@@ -1,0 +1,10 @@
+name = "MmxLean"
+defaultTargets = ["MmxLean"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "065b579eb34c2ff551de6ae0177932a0667ef550"
+
+[[lean_lib]]
+name = "MmxLean"

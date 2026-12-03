@@ -1,0 +1,7 @@
+'MmxLean.C.C1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MmxLean.C.C2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MmxLean.C.C3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MmxLean.C.C4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MmxLean.C.C5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MmxLean.C.C5_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MmxLean.C.C6' depends on axioms: [propext, Classical.choice, Quot.sound]
